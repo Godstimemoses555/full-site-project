@@ -1,0 +1,42 @@
+.mobile{
+    display: flex;
+
+}
+
+.pc{
+    display: none;
+}
+
+.closeimg1{
+    display: flex;
+}
+
+.hambugerimg2{
+    display: flex;
+}
+
+@media(max-width:500px){
+    .mobile{
+        display: flex;
+        position: absolute;
+        right: 0;
+        flex-direction: column;
+    }
+
+    .pc{
+        display: none;
+
+    }
+
+    .closeimg1{
+        display: flex;
+        position: absolute;
+        right: 0;
+    }
+
+    .hambugerimg2{
+        display: flex;
+        position: absolute;
+        right: 0;
+    }
+}
